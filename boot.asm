@@ -13,7 +13,9 @@ efi_main:
     add rsp, 40 ; move pointer back up to get ready for new functions
 
     xor eax, eax
-    ret
+    hang: 
+        hlt
+        jmp hang
 
 print:
     mov rcx, [rdx + 64]          ; sets 1st perameter to a pointer to the cmd line
