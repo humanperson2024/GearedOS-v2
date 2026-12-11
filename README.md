@@ -1,10 +1,10 @@
-### **GearedOS V2**
+# **GearedOS V2**
 
 ###### 
 
 #### 
 
-#### **current requirements**
+### **current requirements**
 
 The following architectures are supported:
 64 bit x86
@@ -17,7 +17,7 @@ UEFI
 
 
 
-#### **how to install**
+### **how to install**
 
 1. **Grab an empty 2 TB maximum USB drive, CD, or any other storage format.**
 2. **Format the storage to Fat32.**
