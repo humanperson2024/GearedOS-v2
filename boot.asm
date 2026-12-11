@@ -4,7 +4,7 @@ default rel
 
 section .data
 currentstring:
-    dw 'w','i','l','l','i','a','m',' ','d','o',' ','s','t','u','f','f',' ','h','e','r','e',0 ; now currentstring is a const containing 22 16 bit numbers
+    dw 'R','a','n','d','G','u','y',' ','d','o',' ','s','t','u','f','f',' ','h','e','r','e',0 ; now currentstring is a const containing 22 16 bit numbers
 
 section .text
 efi_main:
